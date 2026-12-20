@@ -67,4 +67,22 @@ Foi verificada a disponibilidade do serviço FTP no Metasploitable 2.
 - Ferramenta: Medusa 2.3
 - Módulo FTP: identificado e carregado com sucesso.
 
-O módulo foi verificado, mas não foi realizado teste automatizado de autenticação.
+O módulo foi verificado, mas não foi realizado teste automatizado de autenticação.                                                                                                                                                       ## 9. Teste de autenticação FTP
+
+Foi realizado um teste manual de autenticação no serviço FTP do Metasploitable 2, utilizando o Kali Linux.
+
+**Informações do teste:**
+- IP de destino: 192.168.56.102
+- Porta: 21
+- Serviço: FTP
+- Servidor: vsFTPd 2.3.4
+- Usuário utilizado: msfadmin
+- Ferramenta de conexão: cliente FTP do Kali Linux
+
+**Resultado:**
+
+A conexão com o servidor FTP foi estabelecida e o login foi aceito com sucesso.
+
+O servidor confirmou a autenticação, demonstrando que as credenciais utilizadas permitem acesso ao serviço FTP.
+
+**Observação:** este foi um teste manual. A autenticação automatizada com Medusa ainda não foi demonstrada.
