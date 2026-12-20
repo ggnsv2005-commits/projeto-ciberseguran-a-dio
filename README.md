@@ -56,4 +56,15 @@ A prática permitiu conhecer ferramentas de análise de rede, identificar servi�
 
 Todos os testes foram realizados em ambiente virtual controlado, com finalidade educacional.
 
-**Projeto desenvolvido para fins de estudo — DIO.**
+**Projeto desenvolvido para fins de estudo — DIO.**                                                                                                                ## 8. Verificação do módulo FTP com Medusa
+
+Foi verificada a disponibilidade do serviço FTP no Metasploitable 2.
+
+- IP de destino: 192.168.56.102
+- Porta: 21
+- Serviço: FTP
+- Estado: OPEN
+- Ferramenta: Medusa 2.3
+- Módulo FTP: identificado e carregado com sucesso.
+
+O módulo foi verificado, mas não foi realizado teste automatizado de autenticação.
